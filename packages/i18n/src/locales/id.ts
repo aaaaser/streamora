@@ -430,6 +430,8 @@ export const id: TranslationDictionary = {
     header: {
       statusLabel: 'Status aplikasi',
       statusReady: 'Mode Antarmuka',
+      statusDesktopRuntime: 'Runtime Desktop',
+      statusBrowserMode: 'Mode Browser',
       languageLabel: 'Pilih bahasa',
       switchToId: 'Gunakan Bahasa Indonesia',
       switchToEn: 'Gunakan Bahasa Inggris',
@@ -474,6 +476,40 @@ export const id: TranslationDictionary = {
       quickActionAppearance: 'Atur Tampilan',
       quickActionSettings: 'Pengaturan',
       managePlatformsAction: 'Lihat halaman Platform',
+      backend: {
+        title: 'Status Aplikasi & Backend',
+        subtitle:
+          'Informasi sistem dan kesiapan runtime lokal dari backend Rust Tauri.',
+        badgeLoading: 'Memuat...',
+        badgeReady: 'Backend Siap',
+        badgeNotReady: 'Belum Siap',
+        badgeError: 'Gagal Terhubung',
+        badgeBrowserMode: 'Mode Browser',
+        loadingMessage:
+          'Mengambil informasi aplikasi dan memeriksa kesiapan backend desktop...',
+        readyDescription:
+          'Backend desktop Rust Tauri aktif dan merespons perintah sistem dengan normal.',
+        notReadyDescription:
+          'Backend merespons tetapi melaporkan status kesiapan belum aktif.',
+        errorTitle: 'Gagal memuat data dari backend desktop',
+        errorDescription:
+          'Terjadi kendala saat memanggil perintah backend Rust. Anda dapat mencoba memuat ulang status.',
+        browserModeTitle: 'Berjalan dalam Mode Browser',
+        browserModeDescription:
+          'Aplikasi sedang dibuka di browser biasa di luar runtime Tauri Desktop, sehingga perintah backend Rust tidak dipanggil.',
+        browserModeHint:
+          'Jalankan melalui aplikasi desktop Streamora (Tauri) untuk membaca versi paket, sistem operasi, arsitektur, dan status backend secara langsung.',
+        retryAction: 'Coba Lagi',
+        refreshAction: 'Muat Ulang',
+        appNameLabel: 'Nama Aplikasi',
+        appVersionLabel: 'Versi Aplikasi',
+        osLabel: 'Sistem Operasi',
+        archLabel: 'Arsitektur',
+        readinessLabel: 'Kesiapan Backend',
+        readinessReady: 'Siap',
+        readinessNotReady: 'Belum Siap',
+        environmentLabel: 'Lingkungan Runtime',
+      },
     },
     overlay: {
       title: 'Overlay',

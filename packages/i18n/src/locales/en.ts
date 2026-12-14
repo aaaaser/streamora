@@ -430,6 +430,8 @@ export const en: TranslationDictionary = {
     header: {
       statusLabel: 'Application status',
       statusReady: 'UI Mode',
+      statusDesktopRuntime: 'Desktop Runtime',
+      statusBrowserMode: 'Browser Mode',
       languageLabel: 'Select language',
       switchToId: 'Switch to Bahasa Indonesia',
       switchToEn: 'Switch to English',
@@ -474,6 +476,40 @@ export const en: TranslationDictionary = {
       quickActionAppearance: 'Customize Appearance',
       quickActionSettings: 'Open Settings',
       managePlatformsAction: 'View Platforms page',
+      backend: {
+        title: 'Application & Backend Status',
+        subtitle:
+          'Live application metadata and local runtime readiness from the Rust Tauri backend.',
+        badgeLoading: 'Loading...',
+        badgeReady: 'Backend Ready',
+        badgeNotReady: 'Not Ready',
+        badgeError: 'Backend Error',
+        badgeBrowserMode: 'Browser Mode',
+        loadingMessage:
+          'Fetching application details and checking desktop backend readiness...',
+        readyDescription:
+          'The local Rust Tauri desktop backend is active and responding normally.',
+        notReadyDescription:
+          'The backend responded, but reported that it is not yet ready.',
+        errorTitle: 'Unable to reach the desktop backend',
+        errorDescription:
+          'An error occurred while invoking the Rust backend commands. You can retry loading the status.',
+        browserModeTitle: 'Running in Browser Mode',
+        browserModeDescription:
+          'The interface is currently open in a standard web browser outside the Tauri desktop runtime, so Rust backend commands are not invoked.',
+        browserModeHint:
+          'Launch via the Streamora desktop application (Tauri) to inspect live package version, operating system, architecture, and backend readiness.',
+        retryAction: 'Retry',
+        refreshAction: 'Refresh',
+        appNameLabel: 'Application Name',
+        appVersionLabel: 'Application Version',
+        osLabel: 'Operating System',
+        archLabel: 'Architecture',
+        readinessLabel: 'Backend Readiness',
+        readinessReady: 'Ready',
+        readinessNotReady: 'Not Ready',
+        environmentLabel: 'Runtime Environment',
+      },
     },
     overlay: {
       title: 'Overlay',

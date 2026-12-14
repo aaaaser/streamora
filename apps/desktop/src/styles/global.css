@@ -411,6 +411,127 @@
   justify-content: flex-start;
 }
 
+/* Backend Runtime Status Card */
+
+.desk-backend-header-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--st-space-2);
+  flex-wrap: wrap;
+}
+
+.desk-backend-loading,
+.desk-backend-ready {
+  display: flex;
+  flex-direction: column;
+  gap: var(--st-space-4);
+}
+
+.desk-backend-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: var(--st-space-3);
+  margin: 0;
+}
+
+.desk-backend-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--st-space-1);
+  padding: var(--st-space-3);
+  border-radius: var(--st-radius-md);
+  background-color: var(--st-surface-secondary);
+  border: 1px solid var(--st-border-subtle);
+}
+
+.desk-backend-item dt,
+.desk-backend-item dd {
+  margin: 0;
+}
+
+.desk-backend-item__badge {
+  display: flex;
+  align-items: center;
+  padding-top: 2px;
+}
+
+.desk-mono {
+  font-family: var(--st-font-mono);
+}
+
+.desk-skeleton {
+  display: block;
+  border-radius: var(--st-radius-sm);
+  background-color: var(--st-border-subtle);
+  animation: desk-skeleton-pulse 1.4s ease-in-out infinite;
+}
+
+.desk-skeleton--label {
+  width: 64%;
+  height: 12px;
+}
+
+.desk-skeleton--value {
+  width: 82%;
+  height: 18px;
+  margin-top: 4px;
+}
+
+@keyframes desk-skeleton-pulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+.desk-backend-callout {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--st-space-3);
+  padding: var(--st-space-4);
+  border-radius: var(--st-radius-md);
+  border: 1px solid var(--st-border-subtle);
+}
+
+.desk-backend-callout--info {
+  background-color: var(--st-surface-secondary);
+  border-color: var(--st-border-default);
+}
+
+.desk-backend-callout--error {
+  background-color: var(--st-status-error-bg);
+  border-color: var(--st-status-error-border);
+}
+
+.desk-backend-callout__icon {
+  flex-shrink: 0;
+  padding-top: 2px;
+}
+
+.desk-backend-callout__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--st-space-2);
+  min-width: 0;
+}
+
+.desk-backend-error-detail {
+  margin: 0;
+  padding: var(--st-space-2) var(--st-space-3);
+  border-radius: var(--st-radius-sm);
+  background-color: var(--st-bg-subtle);
+  border: 1px solid var(--st-border-subtle);
+  color: var(--st-status-error-text);
+  word-break: break-word;
+}
+
+.desk-backend-callout__actions {
+  padding-top: var(--st-space-1);
+}
+
 /* Overlay Management */
 
 .desk-empty-state {

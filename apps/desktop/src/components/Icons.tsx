@@ -204,3 +204,32 @@ export function ExternalLinkIcon() {
     </svg>
   );
 }
+
+export function RefreshIcon() {
+  return (
+    <svg viewBox="0 0 20 20" fill="none">
+      <path
+        d="M15.6 10a5.6 5.6 0 1 1-1.4-3.7M15.6 4.2v2.6H13"
+        stroke="currentColor"
+        strokeWidth="1.6"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+export function AlertCircleIcon() {
+  return (
+    <svg viewBox="0 0 20 20" fill="none">
+      <circle cx="10" cy="10" r="7.2" stroke="currentColor" strokeWidth="1.6" />
+      <path
+        d="M10 6.5v4.2M10 13.5h.01"
+        stroke="currentColor"
+        strokeWidth="1.7"
+        strokeLinecap="round"
+      />
+    </svg>
+  );
+}
+

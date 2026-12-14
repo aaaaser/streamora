@@ -1,6 +1,7 @@
 import type { DesktopRoute } from '@streamora/types';
 import { Badge, Button, Icon, Tooltip, cn, useTheme } from '@streamora/ui';
 import { useLocale } from '../i18n/LocaleContext';
+import { desktopRuntimeBridge } from '../runtime/desktopBridge';
 import { MenuIcon, MoonIcon, SunIcon } from './Icons';
 
 export interface AppHeaderProps {
@@ -12,6 +13,11 @@ export function AppHeader({ activeRoute, onOpenMobileMenu }: AppHeaderProps) {
   const { theme, toggleTheme } = useTheme();
   const { locale, setLocale, dictionary } = useLocale();
   const { desktop, ui } = dictionary;
+
+  const isTauriRuntime = desktopRuntimeBridge.isTauriRuntime();
+  const runtimeBadgeLabel = isTauriRuntime
+    ? desktop.header.statusDesktopRuntime
+    : desktop.header.statusBrowserMode;
 
   const routeTitleMap: Record<DesktopRoute, string> = {
     dashboard: desktop.nav.dashboard,
@@ -46,11 +52,11 @@ export function AppHeader({ activeRoute, onOpenMobileMenu }: AppHeaderProps) {
 
       <div className="desk-header__right">
         <Badge
-          variant="neutral"
+          variant={isTauriRuntime ? 'primary' : 'secondary'}
           size="sm"
-          aria-label={`${desktop.header.statusLabel}: ${desktop.header.statusReady}`}
+          aria-label={`${desktop.header.statusLabel}: ${runtimeBadgeLabel}`}
         >
-          {desktop.header.statusReady}
+          {runtimeBadgeLabel}
         </Badge>
 
         <div

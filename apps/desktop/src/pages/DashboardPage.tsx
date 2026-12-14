@@ -9,6 +9,7 @@ import {
   Divider,
   Icon,
 } from '@streamora/ui';
+import { BackendStatusCard } from '../components/BackendStatusCard';
 import {
   ActivityIcon,
   ArrowRightIcon,
@@ -47,7 +48,7 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
         description={dashboard.description}
       />
 
-      <section className="desk-grid desk-grid--hero" aria-label={dashboard.welcomeTitle}>
+      <section className="desk-section" aria-label={dashboard.welcomeTitle}>
         <Card padding="lg">
           <CardHeader>
             <h2 className="st-text-h3 desk-card-title">{dashboard.welcomeTitle}</h2>
@@ -57,17 +58,7 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
           </CardBody>
         </Card>
 
-        <Card padding="lg">
-          <CardHeader>
-            <h2 className="st-text-h3 desk-card-title">{dashboard.appStatusTitle}</h2>
-            <Badge variant="primary">{dashboard.appStatusBadge}</Badge>
-          </CardHeader>
-          <CardBody>
-            <p className="st-text-body desk-card-text">
-              {dashboard.appStatusDescription}
-            </p>
-          </CardBody>
-        </Card>
+        <BackendStatusCard />
       </section>
 
       <section className="desk-section" aria-labelledby="desk-platform-status-heading">

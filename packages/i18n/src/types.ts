@@ -209,6 +209,8 @@ export interface DesktopTranslations {
   readonly header: {
     readonly statusLabel: string;
     readonly statusReady: string;
+    readonly statusDesktopRuntime: string;
+    readonly statusBrowserMode: string;
     readonly languageLabel: string;
     readonly switchToId: string;
     readonly switchToEn: string;
@@ -246,6 +248,33 @@ export interface DesktopTranslations {
     readonly quickActionAppearance: string;
     readonly quickActionSettings: string;
     readonly managePlatformsAction: string;
+    readonly backend: {
+      readonly title: string;
+      readonly subtitle: string;
+      readonly badgeLoading: string;
+      readonly badgeReady: string;
+      readonly badgeNotReady: string;
+      readonly badgeError: string;
+      readonly badgeBrowserMode: string;
+      readonly loadingMessage: string;
+      readonly readyDescription: string;
+      readonly notReadyDescription: string;
+      readonly errorTitle: string;
+      readonly errorDescription: string;
+      readonly browserModeTitle: string;
+      readonly browserModeDescription: string;
+      readonly browserModeHint: string;
+      readonly retryAction: string;
+      readonly refreshAction: string;
+      readonly appNameLabel: string;
+      readonly appVersionLabel: string;
+      readonly osLabel: string;
+      readonly archLabel: string;
+      readonly readinessLabel: string;
+      readonly readinessReady: string;
+      readonly readinessNotReady: string;
+      readonly environmentLabel: string;
+    };
   };
   readonly overlay: {
     readonly title: string;
