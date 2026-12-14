@@ -5,6 +5,12 @@ export type {
   TargetOperatingSystem,
 } from './app';
 export type {
+  BackendAppInfo,
+  BackendCommandResult,
+  BackendErrorPayload,
+  BackendFailureReason,
+  BackendRuntimeEnvironmentInfo,
+  BackendRuntimeStatus,
   DesktopRoute,
   DesktopRuntimeBridge,
   DesktopRuntimeKind,

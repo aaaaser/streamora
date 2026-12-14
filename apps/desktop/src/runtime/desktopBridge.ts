@@ -1,10 +1,15 @@
+import { isTauri } from '@tauri-apps/api/core';
 import type { DesktopRuntimeBridge, DesktopRuntimeKind } from '@streamora/types';
 
 function detectTauriRuntime(): boolean {
   if (typeof window === 'undefined') {
     return false;
   }
-  return '__TAURI_INTERNALS__' in window || '__TAURI__' in window;
+  try {
+    return isTauri();
+  } catch {
+    return '__TAURI_INTERNALS__' in window || '__TAURI__' in window;
+  }
 }
 
 function resolveRuntimeKind(): DesktopRuntimeKind {
@@ -12,7 +17,7 @@ function resolveRuntimeKind(): DesktopRuntimeKind {
 }
 
 /**
- * Isolated boundary for future Tauri 2 IPC commands.
+ * Isolated boundary for Tauri 2 runtime detection.
  * Keeps presentation components decoupled from Rust/Tauri runtime details.
  */
 export const desktopRuntimeBridge: DesktopRuntimeBridge = {
