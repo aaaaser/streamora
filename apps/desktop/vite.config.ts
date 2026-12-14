@@ -14,6 +14,8 @@ export default defineConfig({
       '@streamora/types': path.resolve(import.meta.dirname, '../../packages/types/src/index.ts'),
       '@streamora/shared': path.resolve(import.meta.dirname, '../../packages/shared/src/index.ts'),
       '@streamora/i18n': path.resolve(import.meta.dirname, '../../packages/i18n/src/index.ts'),
+      '@streamora/ui/styles': path.resolve(import.meta.dirname, '../../packages/ui/src/styles/index.css'),
+      '@streamora/ui': path.resolve(import.meta.dirname, '../../packages/ui/src/index.ts'),
     },
   },
   server: {

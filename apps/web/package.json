@@ -13,6 +13,7 @@
     "@streamora/i18n": "0.1.0",
     "@streamora/shared": "0.1.0",
     "@streamora/types": "0.1.0",
+    "@streamora/ui": "0.1.0",
     "react": "^19.0.1",
     "react-dom": "^19.0.1"
   },

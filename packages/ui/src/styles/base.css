@@ -1,0 +1,110 @@
+/*
+ * Streamora Design System — Base Typography & Accessibility Defaults
+ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: var(--st-font-sans);
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  background-color: var(--st-bg-canvas);
+  color: var(--st-text-primary);
+  font-family: var(--st-font-sans);
+  font-size: var(--st-text-body-size);
+  line-height: var(--st-text-body-line);
+  font-weight: var(--st-text-body-weight);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--st-focus-border);
+  outline-offset: 2px;
+}
+
+/* Typography utility classes */
+.st-text-display {
+  font-size: var(--st-text-display-size);
+  line-height: var(--st-text-display-line);
+  font-weight: var(--st-text-display-weight);
+  letter-spacing: var(--st-text-display-tracking);
+  text-wrap: balance;
+}
+
+.st-text-h1 {
+  font-size: var(--st-text-h1-size);
+  line-height: var(--st-text-h1-line);
+  font-weight: var(--st-text-h1-weight);
+  letter-spacing: var(--st-text-h1-tracking);
+  text-wrap: balance;
+}
+
+.st-text-h2 {
+  font-size: var(--st-text-h2-size);
+  line-height: var(--st-text-h2-line);
+  font-weight: var(--st-text-h2-weight);
+  letter-spacing: var(--st-text-h2-tracking);
+}
+
+.st-text-h3 {
+  font-size: var(--st-text-h3-size);
+  line-height: var(--st-text-h3-line);
+  font-weight: var(--st-text-h3-weight);
+  letter-spacing: var(--st-text-h3-tracking);
+}
+
+.st-text-body {
+  font-size: var(--st-text-body-size);
+  line-height: var(--st-text-body-line);
+  font-weight: var(--st-text-body-weight);
+  letter-spacing: var(--st-text-body-tracking);
+}
+
+.st-text-small {
+  font-size: var(--st-text-small-size);
+  line-height: var(--st-text-small-line);
+  font-weight: var(--st-text-small-weight);
+  letter-spacing: var(--st-text-small-tracking);
+}
+
+.st-text-label {
+  font-size: var(--st-text-label-size);
+  line-height: var(--st-text-label-line);
+  font-weight: var(--st-text-label-weight);
+  letter-spacing: var(--st-text-label-tracking);
+}
+
+.st-text-button {
+  font-size: var(--st-text-button-size);
+  line-height: var(--st-text-button-line);
+  font-weight: var(--st-text-button-weight);
+  letter-spacing: var(--st-text-button-tracking);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

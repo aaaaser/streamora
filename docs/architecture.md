@@ -13,20 +13,18 @@ Dokumen ini menjelaskan struktur arsitektur dasar proyek **Streamora** pada Fase
    - `@streamora/types`: Kontrak tipe data TypeScript murni tanpa dependensi eksternal.
    - `@streamora/shared`: Konstanta dan utilitas lintas aplikasi yang bergantung hanya pada `@streamora/types`.
    - `@streamora/i18n`: Struktur lokalisasi (`id`, `en`) dan helper kamus terketik (*strongly typed*).
+   - `@streamora/ui`: Fondasi sistem desain (token CSS, tema Dark/Light, tipografi, manajemen tema, dan komponen UI aksesibel yang dapat digunakan ulang).
 
 3. **TypeScript Strict Mode**
    - Seluruh paket dan aplikasi mewarisi `tsconfig.base.json` dengan opsi `"strict": true`, `"noUnusedLocals": true`, `"noUnusedParameters": true`, `"noFallthroughCasesInSwitch": true`, dan `"noUncheckedIndexedAccess": true`.
-
-4. **Ruang Lingkup Fase 1**
-   - Belum ada antarmuka visual (landing page, dashboard desktop, atau widget overlay).
-   - Belum ada logika backend, perintah Tauri IPC, maupun integrasi OBS.
 
 ## Arah Dependensi Internal
 
 ```text
 apps/desktop  ──┐
-                ├──▶ @streamora/shared ──▶ @streamora/types
-apps/web      ──┤
+                ├──▶ @streamora/ui ─────┬──▶ @streamora/types
+apps/web      ──┤                       └──▶ @streamora/i18n
+                ├──▶ @streamora/shared ────▶ @streamora/types
                 └──▶ @streamora/i18n
 ```
 

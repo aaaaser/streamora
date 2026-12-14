@@ -19,7 +19,9 @@
     "paths": {
       "@streamora/types": ["./packages/types/src/index.ts"],
       "@streamora/shared": ["./packages/shared/src/index.ts"],
-      "@streamora/i18n": ["./packages/i18n/src/index.ts"]
+      "@streamora/i18n": ["./packages/i18n/src/index.ts"],
+      "@streamora/ui": ["./packages/ui/src/index.ts"],
+      "@streamora/ui/styles": ["./packages/ui/src/styles/index.css"]
     }
   }
 }

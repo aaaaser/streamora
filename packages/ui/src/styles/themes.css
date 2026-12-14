@@ -1,0 +1,140 @@
+/*
+ * Streamora Design System — Theme Tokens (Dark & Light Mode)
+ * Restrained neutral canvases with purple primary and blue secondary accents.
+ * Avoids pure black (#000) and pure white (#fff) across primary surfaces.
+ */
+
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Backgrounds & surfaces (deep charcoal-navy) */
+  --st-bg-canvas: #0e1118;
+  --st-bg-subtle: #131722;
+  --st-surface-primary: #171c29;
+  --st-surface-secondary: #1d2434;
+  --st-surface-elevated: #232b3e;
+  --st-surface-overlay: rgba(8, 11, 18, 0.72);
+
+  /* Text hierarchy (WCAG AA compliant) */
+  --st-text-primary: #eef1f7;
+  --st-text-secondary: #b5bfd2;
+  --st-text-muted: #8490a8;
+  --st-text-on-accent: #f7f8fc;
+
+  /* Borders */
+  --st-border-subtle: #242c40;
+  --st-border-default: #313b54;
+  --st-border-strong: #465375;
+
+  /* Brand accents — Purple primary & Blue secondary */
+  --st-accent-primary: #6c5ce7;
+  --st-accent-primary-hover: #7c6ef0;
+  --st-accent-primary-active: #5c4bd8;
+  --st-accent-primary-subtle: rgba(108, 92, 231, 0.16);
+  --st-accent-primary-border: rgba(124, 110, 240, 0.38);
+  --st-accent-primary-text: #bfb6ff;
+
+  --st-accent-secondary: #3474e0;
+  --st-accent-secondary-hover: #4683eb;
+  --st-accent-secondary-active: #2763cb;
+  --st-accent-secondary-subtle: rgba(52, 116, 224, 0.16);
+  --st-accent-secondary-border: rgba(70, 131, 235, 0.38);
+  --st-accent-secondary-text: #95beff;
+
+  /* Semantic states */
+  --st-status-success: #2ea87b;
+  --st-status-success-bg: rgba(46, 168, 123, 0.14);
+  --st-status-success-border: rgba(46, 168, 123, 0.34);
+  --st-status-success-text: #79e0b8;
+
+  --st-status-warning: #d89b32;
+  --st-status-warning-bg: rgba(216, 155, 50, 0.14);
+  --st-status-warning-border: rgba(216, 155, 50, 0.34);
+  --st-status-warning-text: #f3c873;
+
+  --st-status-error: #d94c5b;
+  --st-status-error-hover: #e55c6b;
+  --st-status-error-active: #c43c4b;
+  --st-status-error-bg: rgba(217, 76, 91, 0.14);
+  --st-status-error-border: rgba(217, 76, 91, 0.36);
+  --st-status-error-text: #f695a0;
+
+  /* Interactive states */
+  --st-hover-surface: rgba(238, 241, 247, 0.055);
+  --st-active-surface: rgba(238, 241, 247, 0.095);
+  --st-focus-ring: rgba(124, 110, 240, 0.42);
+  --st-focus-border: #8d80f7;
+  --st-disabled-opacity: 0.48;
+
+  /* Restrained shadows */
+  --st-shadow-sm: 0 1px 2px rgba(4, 7, 14, 0.32);
+  --st-shadow-md: 0 10px 28px rgba(4, 7, 14, 0.44);
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+
+  /* Backgrounds & surfaces (soft cool-tinted neutrals) */
+  --st-bg-canvas: #f3f5f9;
+  --st-bg-subtle: #eaedf4;
+  --st-surface-primary: #fafbfd;
+  --st-surface-secondary: #eff2f7;
+  --st-surface-elevated: #fdfdfe;
+  --st-surface-overlay: rgba(18, 24, 38, 0.42);
+
+  /* Text hierarchy (WCAG AA compliant) */
+  --st-text-primary: #171c28;
+  --st-text-secondary: #434e65;
+  --st-text-muted: #5d6880;
+  --st-text-on-accent: #fafbfd;
+
+  /* Borders */
+  --st-border-subtle: #e2e6f0;
+  --st-border-default: #ccd3e2;
+  --st-border-strong: #aab4cb;
+
+  /* Brand accents — Purple primary & Blue secondary */
+  --st-accent-primary: #5b49d8;
+  --st-accent-primary-hover: #4d3bc8;
+  --st-accent-primary-active: #4130b6;
+  --st-accent-primary-subtle: #efedfc;
+  --st-accent-primary-border: #cfc8f7;
+  --st-accent-primary-text: #4635ba;
+
+  --st-accent-secondary: #2862c7;
+  --st-accent-secondary-hover: #1f54b3;
+  --st-accent-secondary-active: #19479c;
+  --st-accent-secondary-subtle: #eaf1fc;
+  --st-accent-secondary-border: #bfd5f7;
+  --st-accent-secondary-text: #1e50a8;
+
+  /* Semantic states */
+  --st-status-success: #16855c;
+  --st-status-success-bg: #e7f6f0;
+  --st-status-success-border: #b6e3d1;
+  --st-status-success-text: #116847;
+
+  --st-status-warning: #a86d0e;
+  --st-status-warning-bg: #fcf4e4;
+  --st-status-warning-border: #edd29f;
+  --st-status-warning-text: #805209;
+
+  --st-status-error: #c73545;
+  --st-status-error-hover: #b22a39;
+  --st-status-error-active: #9a2230;
+  --st-status-error-bg: #fdecef;
+  --st-status-error-border: #f3bcc3;
+  --st-status-error-text: #9c2331;
+
+  /* Interactive states */
+  --st-hover-surface: rgba(23, 28, 40, 0.045);
+  --st-active-surface: rgba(23, 28, 40, 0.085);
+  --st-focus-ring: rgba(91, 73, 216, 0.26);
+  --st-focus-border: #5b49d8;
+  --st-disabled-opacity: 0.5;
+
+  /* Restrained shadows */
+  --st-shadow-sm: 0 1px 2px rgba(23, 28, 40, 0.06);
+  --st-shadow-md: 0 10px 28px rgba(23, 28, 40, 0.12);
+}

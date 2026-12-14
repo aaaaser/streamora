@@ -21,7 +21,7 @@
     "build:web": "npm run build --workspace=@streamora/web",
     "build:desktop": "npm run build --workspace=@streamora/desktop",
     "typecheck": "npm run typecheck:packages && npm run typecheck:web && npm run typecheck:desktop",
-    "typecheck:packages": "tsc -p packages/types/tsconfig.json --noEmit && tsc -p packages/shared/tsconfig.json --noEmit && tsc -p packages/i18n/tsconfig.json --noEmit",
+    "typecheck:packages": "tsc -p packages/types/tsconfig.json --noEmit && tsc -p packages/shared/tsconfig.json --noEmit && tsc -p packages/i18n/tsconfig.json --noEmit && tsc -p packages/ui/tsconfig.json --noEmit",
     "typecheck:web": "tsc -p apps/web/tsconfig.json --noEmit && tsc -p apps/web/tsconfig.node.json --noEmit",
     "typecheck:desktop": "tsc -p apps/desktop/tsconfig.json --noEmit && tsc -p apps/desktop/tsconfig.node.json --noEmit",
     "preview": "vite preview",

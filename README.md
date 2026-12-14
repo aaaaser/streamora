@@ -115,8 +115,9 @@ streamora/
 ├── packages/
 │   ├── types/                   # @streamora/types — Definisi tipe TypeScript bersama
 │   ├── shared/                  # @streamora/shared — Konstanta dan utilitas lintas aplikasi
-│   └── i18n/                    # @streamora/i18n — Struktur dan kamus internasionalisasi
-├── docs/                        # Dokumentasi arsitektur dan panduan kontribusi developer
+│   ├── i18n/                    # @streamora/i18n — Struktur dan kamus internasionalisasi
+│   └── ui/                      # @streamora/ui — Sistem desain, tema Dark/Light, dan komponen UI fondasi
+├── docs/                        # Dokumentasi arsitektur, sistem desain, dan panduan kontribusi developer
 ├── .github/
 │   └── workflows/               # Workflow GitHub Actions (CI & kerangka rilis desktop)
 ├── Cargo.toml                   # Konfigurasi Cargo workspace di root
@@ -137,4 +138,4 @@ Gunakan Bahasa Indonesia yang ringkas dan konsisten untuk setiap pesan commit:
 - `docs: memperbarui dokumentasi developer`
 - `chore: merapikan struktur direktori`
 
-Lihat [docs/contributing.md](docs/contributing.md) dan [docs/architecture.md](docs/architecture.md) untuk rincian standar kode dan batasan arsitektur.
+Lihat [docs/architecture.md](docs/architecture.md), [docs/design-system.md](docs/design-system.md), dan [docs/contributing.md](docs/contributing.md) untuk rincian arsitektur, sistem desain, dan standar kode.

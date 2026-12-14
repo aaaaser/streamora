@@ -10,3 +10,4 @@ export type {
   OverlayDimensions,
   OverlayPosition,
 } from './overlay';
+export type { ThemeMode, ThemeStorageAdapter } from './theme';
