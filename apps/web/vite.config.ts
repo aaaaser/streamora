@@ -1,0 +1,18 @@
+import path from 'node:path';
+import react from '@vitejs/plugin-react';
+import { defineConfig } from 'vite';
+
+export default defineConfig({
+  plugins: [react()],
+  resolve: {
+    alias: {
+      '@': path.resolve(import.meta.dirname, 'src'),
+      '@streamora/types': path.resolve(import.meta.dirname, '../../packages/types/src/index.ts'),
+      '@streamora/shared': path.resolve(import.meta.dirname, '../../packages/shared/src/index.ts'),
+      '@streamora/i18n': path.resolve(import.meta.dirname, '../../packages/i18n/src/index.ts'),
+    },
+  },
+  server: {
+    port: 5173,
+  },
+});

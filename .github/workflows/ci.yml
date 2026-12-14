@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  typecheck-and-build:
+    name: Typecheck & Frontend Build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositori
+        uses: actions/checkout@v4
+
+      - name: Siapkan Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instal dependensi workspace
+        run: npm install
+
+      - name: Jalankan pemeriksaan TypeScript
+        run: npm run typecheck
+
+      - name: Build aplikasi web
+        run: npm run build:web
+
+      - name: Build frontend aplikasi desktop
+        run: npm run build:desktop
+
+  rust-check:
+    name: Rust & Tauri Check (Windows)
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repositori
+        uses: actions/checkout@v4
+
+      - name: Siapkan toolchain Rust stabil
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache dependensi Cargo
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: apps/desktop/src-tauri -> target
+
+      - name: Jalankan cargo check
+        run: cargo check --manifest-path apps/desktop/src-tauri/Cargo.toml

@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+build/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Rust & Tauri
+target/
+apps/desktop/src-tauri/target/
+apps/desktop/src-tauri/gen/
+
+# Vercel
+.vercel/
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
+
+# Environment variables
+.env*
+!.env.example

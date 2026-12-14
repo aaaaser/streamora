@@ -1,0 +1,6 @@
+{
+  "name": "Streamora",
+  "description": "Lightweight streaming overlay application monorepo for Windows 10 and Windows 11.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

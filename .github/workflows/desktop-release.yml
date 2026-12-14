@@ -1,0 +1,33 @@
+name: Desktop Release (Future Phase)
+
+# Workflow kerangka untuk distribusi Windows (GitHub Releases) pada fase mendatang.
+# Saat ini hanya dapat dipicu secara manual dan akan dilengkapi dengan tauri-apps/tauri-action
+# setelah aset ikon, signing, dan fitur desktop siap dirilis.
+on:
+  workflow_dispatch:
+
+jobs:
+  verify-release-readiness:
+    name: Verifikasi Build Desktop Windows
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repositori
+        uses: actions/checkout@v4
+
+      - name: Siapkan Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Siapkan toolchain Rust stabil
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Instal dependensi workspace
+        run: npm install
+
+      - name: Build frontend desktop
+        run: npm run build:desktop
+
+      - name: Validasi kompilasi Rust
+        run: cargo check --manifest-path apps/desktop/src-tauri/Cargo.toml

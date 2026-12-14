@@ -1,0 +1,6 @@
+/* Base stylesheet placeholder for @streamora/web. UI styles will be added in future phases. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
