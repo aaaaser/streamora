@@ -14,6 +14,20 @@ export default defineConfig({
       '@streamora/ui': path.resolve(import.meta.dirname, '../../packages/ui/src/index.ts'),
     },
   },
+  build: {
+    rolldownOptions: {
+      output: {
+        codeSplitting: {
+          groups: [
+            {
+              name: 'vendor-react',
+              test: /[\\/]node_modules[\\/](react|react-dom|scheduler)[\\/]/,
+            },
+          ],
+        },
+      },
+    },
+  },
   server: {
     port: 5173,
   },
