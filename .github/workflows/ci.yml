@@ -18,7 +18,6 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
 
       - name: Instal dependensi workspace
         run: npm install
@@ -44,8 +43,6 @@ jobs:
 
       - name: Cache dependensi Cargo
         uses: Swatinem/rust-cache@v2
-        with:
-          workspaces: apps/desktop/src-tauri -> target
 
       - name: Jalankan cargo check
-        run: cargo check --manifest-path apps/desktop/src-tauri/Cargo.toml
+        run: cargo check --workspace

@@ -33,9 +33,13 @@
     "allowImportingTsExtensions": true,
     "noEmit": true
   },
+  "include": [
+    "src",
+    "vite.config.ts"
+  ],
   "exclude": [
     "dist",
-    "apps/*/dist",
-    "apps/desktop/src-tauri/target"
+    "apps",
+    "packages"
   ]
 }

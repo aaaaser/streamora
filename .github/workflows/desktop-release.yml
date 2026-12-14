@@ -18,7 +18,6 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
 
       - name: Siapkan toolchain Rust stabil
         uses: dtolnay/rust-toolchain@stable
@@ -30,4 +29,4 @@ jobs:
         run: npm run build:desktop
 
       - name: Validasi kompilasi Rust
-        run: cargo check --manifest-path apps/desktop/src-tauri/Cargo.toml
+        run: cargo check --workspace

@@ -33,10 +33,10 @@ cargo --version
 
 ## Instalasi Repositori
 
-Kloning repositori ke perangkat lokal Anda:
+Kloning repositori ke perangkat lokal Anda dari [https://github.com/aaaaser/streamora](https://github.com/aaaaser/streamora):
 
 ```bash
-git clone https://github.com/<organisasi-atau-username>/streamora.git
+git clone https://github.com/aaaaser/streamora.git
 cd streamora
 ```
 
@@ -50,26 +50,28 @@ Jalankan perintah berikut di direktori root monorepo untuk menginstal seluruh de
 npm install
 ```
 
-Untuk mengunduh dan memverifikasi dependensi Rust (*crates*) pada aplikasi desktop secara lokal:
+Untuk mengunduh dan memverifikasi dependensi Rust (*crates*) melalui Cargo workspace di root:
 
 ```bash
-cargo fetch --manifest-path apps/desktop/src-tauri/Cargo.toml
+cargo fetch
+cargo check --workspace
 ```
 
-> **Catatan:** Pada pengembangan pertama aplikasi desktop, jalankan `npm run tauri --workspace=@streamora/desktop -- icon <path-ke-logo.png>` setelah aset ikon tersedia agar file ikon di `apps/desktop/src-tauri/icons/` dapat dihasilkan sebelum proses *bundling*.
+> **Catatan:** Pada Fase 1, `bundle.active` di `apps/desktop/src-tauri/tauri.conf.json` disetel ke `false` hingga aset ikon tersedia. Setelah aset logo siap, jalankan `npm run tauri --workspace=@streamora/desktop -- icon <path-ke-logo.png>` untuk menghasilkan `apps/desktop/src-tauri/icons/`, lalu aktifkan kembali `bundle.active: true` sebelum melakukan *bundling* rilis.
 
 ---
 
 ## Perintah Pengembangan Lokal
 
-Seluruh perintah berikut dapat dijalankan langsung dari direktori root monorepo:
+Seluruh perintah berikut dapat dijalankan langsung dari direktori root monorepo (kompatibel dengan Windows PowerShell, Command Prompt, macOS, dan Linux):
 
 | Perintah | Deskripsi |
 | --- | --- |
 | `npm run dev:web` | Menjalankan server pengembangan Vite untuk website (`apps/web`) di `http://localhost:5173`. |
 | `npm run dev:desktop` | Menjalankan frontend React/Vite aplikasi desktop (`apps/desktop`) di `http://localhost:1420`. |
 | `npm run tauri:dev` | Menjalankan aplikasi desktop lengkap dengan Rust + Tauri 2 (membutuhkan Rust toolchain & prasyarat Tauri lokal). |
-| `npm run typecheck` | Menjalankan pemeriksaan TypeScript *strict* pada seluruh `packages/*`, `apps/web`, dan `apps/desktop`. |
+| `npm run typecheck` | Menjalankan pemeriksaan TypeScript *strict* pada seluruh `packages/*`, `apps/web`, dan `apps/desktop` (termasuk konfigurasi Vite). |
+| `npm run clean` | Menghapus direktori hasil build lintas platform (Windows & POSIX). |
 
 ---
 
@@ -81,7 +83,7 @@ Seluruh perintah berikut dapat dijalankan langsung dari direktori root monorepo:
 npm run build:web
 ```
 
-Hasil build akan tersimpan di `apps/web/dist` dan siap dideploy ke **Vercel** (dengan konfigurasi `apps/web/vercel.json`).
+Hasil build akan tersimpan di `apps/web/dist`. Untuk deployment ke **Vercel**, atur **Root Directory** proyek Vercel ke `apps/web` (konfigurasi instalasi workspace dan rewrite SPA tersedia di `apps/web/vercel.json`).
 
 ### Build Frontend Desktop (`apps/desktop`)
 
@@ -97,7 +99,7 @@ Hasil build frontend akan tersimpan di `apps/desktop/dist`.
 npm run tauri:build
 ```
 
-Perintah ini akan mengompilasi frontend dan binary Rust + Tauri 2 untuk menghasilkan paket Windows (`nsis` / `msi`) di direktori `apps/desktop/src-tauri/target/release/bundle/`.
+Setelah aset ikon dihasilkan dan `bundle.active` diaktifkan, perintah ini akan mengompilasi frontend dan binary Rust + Tauri 2 untuk menghasilkan paket Windows (`nsis` / `msi`) di direktori `target/release/bundle/`.
 
 ---
 
