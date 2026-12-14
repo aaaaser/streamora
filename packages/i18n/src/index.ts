@@ -3,6 +3,7 @@ import { id } from './locales/id';
 import type { SupportedLocale, TranslationDictionary } from './types';
 
 export type {
+  DesktopTranslations,
   SupportedLocale,
   TranslationDictionary,
   WebConceptItem,

@@ -193,6 +193,156 @@ export interface WebTranslations {
   };
 }
 
+export interface DesktopTranslations {
+  readonly nav: {
+    readonly dashboard: string;
+    readonly overlay: string;
+    readonly platforms: string;
+    readonly appearance: string;
+    readonly settings: string;
+    readonly sidebarLabel: string;
+    readonly collapseSidebar: string;
+    readonly expandSidebar: string;
+    readonly openMenu: string;
+    readonly closeMenu: string;
+  };
+  readonly header: {
+    readonly statusLabel: string;
+    readonly statusReady: string;
+    readonly languageLabel: string;
+    readonly switchToId: string;
+    readonly switchToEn: string;
+  };
+  readonly status: {
+    readonly notConnected: string;
+    readonly notConfigured: string;
+    readonly comingSoon: string;
+    readonly inactive: string;
+    readonly draft: string;
+    readonly underEvaluation: string;
+  };
+  readonly dashboard: {
+    readonly title: string;
+    readonly description: string;
+    readonly welcomeTitle: string;
+    readonly welcomeBody: string;
+    readonly appStatusTitle: string;
+    readonly appStatusBadge: string;
+    readonly appStatusDescription: string;
+    readonly platformStatusHeading: string;
+    readonly obsCardTitle: string;
+    readonly obsCardDescription: string;
+    readonly tiktokCardTitle: string;
+    readonly tiktokCardDescription: string;
+    readonly overlaySummaryTitle: string;
+    readonly overlaySummaryCountLabel: string;
+    readonly overlaySummaryDescription: string;
+    readonly recentActivityTitle: string;
+    readonly recentActivityEmptyTitle: string;
+    readonly recentActivityEmptyDescription: string;
+    readonly quickActionsTitle: string;
+    readonly quickActionOverlay: string;
+    readonly quickActionPlatforms: string;
+    readonly quickActionAppearance: string;
+    readonly quickActionSettings: string;
+    readonly managePlatformsAction: string;
+  };
+  readonly overlay: {
+    readonly title: string;
+    readonly description: string;
+    readonly createButton: string;
+    readonly listHeading: string;
+    readonly countSuffix: string;
+    readonly emptyTitle: string;
+    readonly emptyDescription: string;
+    readonly emptyAction: string;
+    readonly editAction: string;
+    readonly deleteAction: string;
+    readonly actionPlaceholderTooltip: string;
+    readonly modalTitle: string;
+    readonly modalDescription: string;
+    readonly modalBody: string;
+    readonly modalClose: string;
+    readonly typeGeneric: string;
+  };
+  readonly platforms: {
+    readonly title: string;
+    readonly description: string;
+    readonly noticeBadge: string;
+    readonly noticeText: string;
+    readonly obs: {
+      readonly name: string;
+      readonly subtitle: string;
+      readonly configureAction: string;
+      readonly infoHeading: string;
+      readonly infoPlaceholder: string;
+      readonly modalTitle: string;
+      readonly modalDescription: string;
+      readonly modalBody: string;
+      readonly modalClose: string;
+    };
+    readonly tiktok: {
+      readonly name: string;
+      readonly subtitle: string;
+      readonly configureAction: string;
+      readonly configureTooltip: string;
+      readonly availabilityHeading: string;
+      readonly availabilityBody: string;
+      readonly evaluationNote: string;
+    };
+  };
+  readonly appearance: {
+    readonly title: string;
+    readonly description: string;
+    readonly themeHeading: string;
+    readonly themeDescription: string;
+    readonly darkTitle: string;
+    readonly darkDescription: string;
+    readonly lightTitle: string;
+    readonly lightDescription: string;
+    readonly activeBadge: string;
+    readonly selectAction: string;
+    readonly resetToSystemAction: string;
+    readonly systemPreferenceActive: string;
+    readonly previewHeading: string;
+    readonly previewDescription: string;
+    readonly previewSampleTitle: string;
+    readonly previewSampleText: string;
+    readonly previewSampleBadge: string;
+    readonly previewPrimaryButton: string;
+    readonly previewSecondaryButton: string;
+    readonly previewInputLabel: string;
+    readonly previewInputPlaceholder: string;
+  };
+  readonly settings: {
+    readonly title: string;
+    readonly description: string;
+    readonly generalTitle: string;
+    readonly generalDescription: string;
+    readonly generalTargetLabel: string;
+    readonly generalTargetValue: string;
+    readonly generalRuntimeLabel: string;
+    readonly generalRuntimeTauri: string;
+    readonly generalRuntimeBrowser: string;
+    readonly languageTitle: string;
+    readonly languageDescription: string;
+    readonly languageSelectLabel: string;
+    readonly languageOptionId: string;
+    readonly languageOptionEn: string;
+    readonly appearanceShortcutTitle: string;
+    readonly appearanceShortcutDescription: string;
+    readonly appearanceShortcutCurrentLabel: string;
+    readonly appearanceShortcutAction: string;
+    readonly appInfoTitle: string;
+    readonly appInfoDescription: string;
+    readonly appNameLabel: string;
+    readonly versionLabel: string;
+    readonly versionPlaceholder: string;
+    readonly repositoryLabel: string;
+    readonly repositoryLinkText: string;
+  };
+}
+
 export interface TranslationDictionary {
   readonly app: {
     readonly name: string;
@@ -212,4 +362,5 @@ export interface TranslationDictionary {
     };
   };
   readonly web: WebTranslations;
+  readonly desktop: DesktopTranslations;
 }

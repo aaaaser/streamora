@@ -414,4 +414,182 @@ export const en: TranslationDictionary = {
       docsCta: 'Open Documentation',
     },
   },
+  desktop: {
+    nav: {
+      dashboard: 'Dashboard',
+      overlay: 'Overlay',
+      platforms: 'Platforms',
+      appearance: 'Appearance',
+      settings: 'Settings',
+      sidebarLabel: 'Desktop application navigation',
+      collapseSidebar: 'Collapse sidebar',
+      expandSidebar: 'Expand sidebar',
+      openMenu: 'Open navigation',
+      closeMenu: 'Close navigation',
+    },
+    header: {
+      statusLabel: 'Application status',
+      statusReady: 'UI Mode',
+      languageLabel: 'Select language',
+      switchToId: 'Switch to Bahasa Indonesia',
+      switchToEn: 'Switch to English',
+    },
+    status: {
+      notConnected: 'Not Connected',
+      notConfigured: 'Not Configured',
+      comingSoon: 'Coming Soon',
+      inactive: 'Inactive',
+      draft: 'Draft',
+      underEvaluation: 'Under Evaluation',
+    },
+    dashboard: {
+      title: 'Dashboard',
+      description:
+        'Overview of application status, streaming platform readiness, and overlay management.',
+      welcomeTitle: 'Welcome to Streamora',
+      welcomeBody:
+        'Manage appearance preferences, language settings, and upcoming streaming platform integrations from one focused Windows workspace.',
+      appStatusTitle: 'Application Status',
+      appStatusBadge: 'UI Preview',
+      appStatusDescription:
+        'The desktop interface is ready. Platform connection modules and overlay rendering will be added in upcoming development phases.',
+      platformStatusHeading: 'Platform Connection Status',
+      obsCardTitle: 'OBS Studio',
+      obsCardDescription:
+        'Integration has not been configured. OBS Studio connection settings will be introduced in a future phase.',
+      tiktokCardTitle: 'TikTok LIVE Studio',
+      tiktokCardDescription:
+        'Integration availability is currently under technical evaluation. No connection is active.',
+      overlaySummaryTitle: 'Overlay Summary',
+      overlaySummaryCountLabel: 'Saved overlays',
+      overlaySummaryDescription:
+        'No overlays created yet. Overlay creation and rendering will become active once the overlay module is implemented.',
+      recentActivityTitle: 'Recent Activity',
+      recentActivityEmptyTitle: 'No recent activity',
+      recentActivityEmptyDescription:
+        'Overlay updates and platform connection events will appear here once those features are implemented.',
+      quickActionsTitle: 'Quick Navigation',
+      quickActionOverlay: 'Open Overlay',
+      quickActionPlatforms: 'Manage Platforms',
+      quickActionAppearance: 'Customize Appearance',
+      quickActionSettings: 'Open Settings',
+      managePlatformsAction: 'View Platforms page',
+    },
+    overlay: {
+      title: 'Overlay',
+      description:
+        'Manage and organize your streaming overlays for Windows.',
+      createButton: 'Create Overlay',
+      listHeading: 'Overlay List',
+      countSuffix: 'items',
+      emptyTitle: 'No overlays created yet',
+      emptyDescription:
+        'Once the overlay module is implemented, you will be able to create, toggle, and organize multiple overlay types here.',
+      emptyAction: 'Create Overlay',
+      editAction: 'Edit',
+      deleteAction: 'Delete',
+      actionPlaceholderTooltip:
+        'This action is a UI placeholder and will be enabled in a future phase.',
+      modalTitle: 'Overlay Creation Not Available Yet',
+      modalDescription: 'Desktop UI implementation stage (Phase 4)',
+      modalBody:
+        'This button is part of the foundational overlay management UI. Creating, saving, and rendering overlays are not implemented in this phase.',
+      modalClose: 'Got it',
+      typeGeneric: 'Standard Overlay',
+    },
+    platforms: {
+      title: 'Platforms',
+      description:
+        'Manage streaming software integrations through isolated, modular platform adapters.',
+      noticeBadge: 'Illustrative States',
+      noticeText:
+        'Live connections to streaming software are not implemented yet. Each platform module is kept independent for future development.',
+      obs: {
+        name: 'OBS Studio',
+        subtitle: 'Local broadcast software integration (planned)',
+        configureAction: 'Configure',
+        infoHeading: 'Connection Information',
+        infoPlaceholder:
+          'OBS Studio connection configuration is not implemented in this UI phase. No live connection is active.',
+        modalTitle: 'OBS Studio Configuration',
+        modalDescription: 'Configuration placeholder — not yet implemented',
+        modalBody:
+          'OBS Studio integration is not enabled in this phase. Connection settings will be added once the desktop communication layer is implemented.',
+        modalClose: 'Close',
+      },
+      tiktok: {
+        name: 'TikTok LIVE Studio',
+        subtitle: 'Independent platform module (under evaluation)',
+        configureAction: 'Configure',
+        configureTooltip:
+          'Configuration is unavailable while TikTok LIVE Studio integration feasibility is under evaluation.',
+        availabilityHeading: 'Integration Availability',
+        availabilityBody:
+          'TikTok LIVE Studio support does not assume the same API or WebSocket model as OBS Studio. Official integration feasibility and methods remain under evaluation.',
+        evaluationNote:
+          'Current status: Under Evaluation — no official connection method has been verified yet.',
+      },
+    },
+    appearance: {
+      title: 'Appearance',
+      description:
+        'Switch between Dark Mode and Light Mode for the Streamora desktop workspace.',
+      themeHeading: 'Interface Theme',
+      themeDescription:
+        'Your selected theme is persisted locally and will not be overridden by operating system theme changes once chosen manually.',
+      darkTitle: 'Dark Mode',
+      darkDescription:
+        'Deep charcoal-navy surfaces designed for visual comfort during dim-room streaming sessions.',
+      lightTitle: 'Light Mode',
+      lightDescription:
+        'Soft neutral surfaces with balanced contrast for well-lit desktop environments.',
+      activeBadge: 'Active',
+      selectAction: 'Select theme',
+      resetToSystemAction: 'Follow system theme',
+      systemPreferenceActive: 'Following system theme preference',
+      previewHeading: 'Theme Preview',
+      previewDescription:
+        'Live preview of Streamora design system components under the currently active theme.',
+      previewSampleTitle: 'Component Preview Card',
+      previewSampleText:
+        'Every desktop screen shares the same color tokens and typography from @streamora/ui.',
+      previewSampleBadge: 'Active Mode',
+      previewPrimaryButton: 'Primary Action',
+      previewSecondaryButton: 'Secondary Action',
+      previewInputLabel: 'Sample Input Field',
+      previewInputPlaceholder: 'Enter sample text',
+    },
+    settings: {
+      title: 'Settings',
+      description:
+        'General application preferences, language selection, and desktop application details.',
+      generalTitle: 'General',
+      generalDescription:
+        'Current runtime environment details for the Streamora desktop app.',
+      generalTargetLabel: 'Target Operating System',
+      generalTargetValue: 'Windows 10 & Windows 11',
+      generalRuntimeLabel: 'Runtime Environment',
+      generalRuntimeTauri: 'Tauri Desktop',
+      generalRuntimeBrowser: 'Browser Preview (Desktop Frontend)',
+      languageTitle: 'Language',
+      languageDescription:
+        'Switch the desktop interface language between Bahasa Indonesia and English.',
+      languageSelectLabel: 'Interface Language',
+      languageOptionId: 'Bahasa Indonesia',
+      languageOptionEn: 'English',
+      appearanceShortcutTitle: 'Appearance Shortcut',
+      appearanceShortcutDescription:
+        'Customize Dark Mode and Light Mode preferences in the Appearance section.',
+      appearanceShortcutCurrentLabel: 'Current active theme',
+      appearanceShortcutAction: 'Open Appearance Settings',
+      appInfoTitle: 'Application Information',
+      appInfoDescription:
+        'Basic project metadata and current release version status.',
+      appNameLabel: 'Application Name',
+      versionLabel: 'Application Version',
+      versionPlaceholder: 'Not yet released (version assigned upon release)',
+      repositoryLabel: 'Source Code Repository',
+      repositoryLinkText: 'github.com/aaaaser/streamora',
+    },
+  },
 };

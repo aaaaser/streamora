@@ -13,9 +13,15 @@ export interface OverlayBounds {
   dimensions: OverlayDimensions;
 }
 
+export type OverlayStatus = 'inactive' | 'draft';
+
+export type OverlayItemType = 'generic';
+
 export interface OverlayDescriptor {
   readonly id: string;
   readonly name: string;
   readonly visible: boolean;
   readonly bounds: OverlayBounds;
+  readonly type?: OverlayItemType;
+  readonly status?: OverlayStatus;
 }

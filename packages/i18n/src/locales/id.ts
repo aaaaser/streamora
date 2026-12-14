@@ -414,4 +414,182 @@ export const id: TranslationDictionary = {
       docsCta: 'Buka Dokumentasi',
     },
   },
+  desktop: {
+    nav: {
+      dashboard: 'Dasbor',
+      overlay: 'Overlay',
+      platforms: 'Platform',
+      appearance: 'Tampilan',
+      settings: 'Pengaturan',
+      sidebarLabel: 'Navigasi aplikasi desktop',
+      collapseSidebar: 'Ciutkan bilah samping',
+      expandSidebar: 'Perluas bilah samping',
+      openMenu: 'Buka navigasi',
+      closeMenu: 'Tutup navigasi',
+    },
+    header: {
+      statusLabel: 'Status aplikasi',
+      statusReady: 'Mode Antarmuka',
+      languageLabel: 'Pilih bahasa',
+      switchToId: 'Gunakan Bahasa Indonesia',
+      switchToEn: 'Gunakan Bahasa Inggris',
+    },
+    status: {
+      notConnected: 'Belum Terhubung',
+      notConfigured: 'Belum Dikonfigurasi',
+      comingSoon: 'Segera Hadir',
+      inactive: 'Nonaktif',
+      draft: 'Draf',
+      underEvaluation: 'Dalam Evaluasi',
+    },
+    dashboard: {
+      title: 'Dasbor',
+      description:
+        'Ringkasan status aplikasi desktop, integrasi platform, dan pengelolaan overlay Streamora.',
+      welcomeTitle: 'Selamat datang di Streamora',
+      welcomeBody:
+        'Kelola preferensi tampilan, bahasa, dan persiapan integrasi platform siaran Anda dari satu ruang kerja desktop yang ringkas.',
+      appStatusTitle: 'Status Aplikasi',
+      appStatusBadge: 'Pratinjau Antarmuka',
+      appStatusDescription:
+        'Antarmuka desktop siap digunakan. Modul koneksi platform dan mesin render overlay akan ditambahkan pada fase pengembangan berikutnya.',
+      platformStatusHeading: 'Status Koneksi Platform',
+      obsCardTitle: 'OBS Studio',
+      obsCardDescription:
+        'Integrasi belum dikonfigurasi. Pengaturan koneksi OBS Studio akan tersedia pada fase integrasi berikutnya.',
+      tiktokCardTitle: 'TikTok LIVE Studio',
+      tiktokCardDescription:
+        'Ketersediaan integrasi sedang dalam evaluasi teknis. Belum ada koneksi aktif.',
+      overlaySummaryTitle: 'Ringkasan Overlay',
+      overlaySummaryCountLabel: 'Overlay tersimpan',
+      overlaySummaryDescription:
+        'Belum ada overlay yang dibuat. Daftar dan editor overlay akan aktif setelah modul overlay diimplementasikan.',
+      recentActivityTitle: 'Aktivitas Terbaru',
+      recentActivityEmptyTitle: 'Belum ada aktivitas',
+      recentActivityEmptyDescription:
+        'Riwayat perubahan overlay dan status koneksi platform akan muncul di sini setelah fitur terkait aktif.',
+      quickActionsTitle: 'Navigasi Cepat',
+      quickActionOverlay: 'Buka Overlay',
+      quickActionPlatforms: 'Kelola Platform',
+      quickActionAppearance: 'Atur Tampilan',
+      quickActionSettings: 'Pengaturan',
+      managePlatformsAction: 'Lihat halaman Platform',
+    },
+    overlay: {
+      title: 'Overlay',
+      description:
+        'Daftar dan struktur pengelolaan overlay siaran Anda di Windows.',
+      createButton: 'Buat Overlay',
+      listHeading: 'Daftar Overlay',
+      countSuffix: 'item',
+      emptyTitle: 'Belum ada overlay yang dibuat',
+      emptyDescription:
+        'Saat modul overlay tersedia, Anda dapat membuat, mengatur visibilitas, dan mengelola berbagai jenis overlay di sini.',
+      emptyAction: 'Buat Overlay',
+      editAction: 'Ubah',
+      deleteAction: 'Hapus',
+      actionPlaceholderTooltip:
+        'Aksi ini masih berupa penampung antarmuka dan akan aktif pada fase berikutnya.',
+      modalTitle: 'Pembuatan Overlay Belum Tersedia',
+      modalDescription: 'Tahap implementasi antarmuka desktop (Fase 4)',
+      modalBody:
+        'Tombol ini merupakan bagian dari fondasi antarmuka pengelolaan overlay. Pembuatan, penyimpanan, dan rendering overlay belum diimplementasikan pada fase ini.',
+      modalClose: 'Mengerti',
+      typeGeneric: 'Overlay Standar',
+    },
+    platforms: {
+      title: 'Platform',
+      description:
+        'Kelola persiapan integrasi perangkat lunak siaran secara terpisah dan modular.',
+      noticeBadge: 'Status Ilustratif',
+      noticeText:
+        'Koneksi langsung ke perangkat lunak siaran belum diimplementasikan. Setiap modul platform dipisahkan agar dapat dikembangkan secara independen.',
+      obs: {
+        name: 'OBS Studio',
+        subtitle: 'Integrasi perangkat lunak siaran lokal (direncanakan)',
+        configureAction: 'Konfigurasi',
+        infoHeading: 'Informasi Koneksi',
+        infoPlaceholder:
+          'Detail pengaturan koneksi OBS Studio belum tersedia pada fase antarmuka ini. Tidak ada koneksi aktif yang berjalan.',
+        modalTitle: 'Konfigurasi OBS Studio',
+        modalDescription: 'Penampung konfigurasi — belum diimplementasikan',
+        modalBody:
+          'Integrasi OBS Studio belum diaktifkan pada fase ini. Pengaturan koneksi resmi akan ditambahkan setelah lapisan komunikasi desktop diimplementasikan.',
+        modalClose: 'Tutup',
+      },
+      tiktok: {
+        name: 'TikTok LIVE Studio',
+        subtitle: 'Integrasi platform terpisah (sedang dievaluasi)',
+        configureAction: 'Konfigurasi',
+        configureTooltip:
+          'Konfigurasi belum tersedia karena metode integrasi TikTok LIVE Studio masih dalam evaluasi.',
+        availabilityHeading: 'Ketersediaan Integrasi',
+        availabilityBody:
+          'Dukungan TikTok LIVE Studio tidak mengasumsikan API atau WebSocket yang sama dengan OBS Studio. Kelayakan dan metode integrasi resmi masih dalam tahap evaluasi.',
+        evaluationNote:
+          'Status saat ini: Dalam Evaluasi — belum ada metode koneksi resmi yang diverifikasi.',
+      },
+    },
+    appearance: {
+      title: 'Tampilan',
+      description:
+        'Pilih tema Mode Gelap atau Mode Terang untuk aplikasi desktop Streamora.',
+      themeHeading: 'Tema Antarmuka',
+      themeDescription:
+        'Preferensi tema disimpan secara lokal dan tidak akan ditimpa oleh tema sistem operasi setelah Anda memilih secara manual.',
+      darkTitle: 'Mode Gelap',
+      darkDescription:
+        'Latar belakang charcoal-navy yang tenang untuk kenyamanan saat siaran di ruangan redup.',
+      lightTitle: 'Mode Terang',
+      lightDescription:
+        'Permukaan netral lembut dengan kontras seimbang untuk lingkungan terang.',
+      activeBadge: 'Aktif',
+      selectAction: 'Pilih tema',
+      resetToSystemAction: 'Ikuti tema sistem',
+      systemPreferenceActive: 'Mengikuti preferensi tema sistem',
+      previewHeading: 'Pratinjau Tema',
+      previewDescription:
+        'Pratinjau langsung komponen sistem desain Streamora pada tema yang sedang aktif.',
+      previewSampleTitle: 'Kartu Pratinjau Komponen',
+      previewSampleText:
+        'Seluruh halaman menggunakan token warna dan tipografi yang sama dari paket @streamora/ui.',
+      previewSampleBadge: 'Mode Aktif',
+      previewPrimaryButton: 'Aksi Utama',
+      previewSecondaryButton: 'Aksi Sekunder',
+      previewInputLabel: 'Contoh Kolom Input',
+      previewInputPlaceholder: 'Masukkan teks contoh',
+    },
+    settings: {
+      title: 'Pengaturan',
+      description:
+        'Preferensi umum aplikasi, pengaturan bahasa, dan informasi aplikasi desktop Streamora.',
+      generalTitle: 'Umum',
+      generalDescription:
+        'Informasi lingkungan eksekusi aplikasi desktop saat ini.',
+      generalTargetLabel: 'Target Sistem Operasi',
+      generalTargetValue: 'Windows 10 & Windows 11',
+      generalRuntimeLabel: 'Lingkungan Runtime',
+      generalRuntimeTauri: 'Tauri Desktop',
+      generalRuntimeBrowser: 'Pratinjau Browser (Frontend Desktop)',
+      languageTitle: 'Bahasa',
+      languageDescription:
+        'Ubah bahasa antarmuka aplikasi antara Bahasa Indonesia dan English.',
+      languageSelectLabel: 'Bahasa Antarmuka',
+      languageOptionId: 'Bahasa Indonesia',
+      languageOptionEn: 'English',
+      appearanceShortcutTitle: 'Pintasan Tampilan',
+      appearanceShortcutDescription:
+        'Sesuaikan tema Mode Gelap dan Mode Terang melalui halaman Tampilan.',
+      appearanceShortcutCurrentLabel: 'Tema aktif saat ini',
+      appearanceShortcutAction: 'Buka Pengaturan Tampilan',
+      appInfoTitle: 'Informasi Aplikasi',
+      appInfoDescription:
+        'Identitas dasar proyek dan status versi aplikasi desktop.',
+      appNameLabel: 'Nama Aplikasi',
+      versionLabel: 'Versi Aplikasi',
+      versionPlaceholder: 'Belum dirilis (versi ditentukan saat rilis resmi)',
+      repositoryLabel: 'Repositori Kode Sumber',
+      repositoryLinkText: 'github.com/aaaaser/streamora',
+    },
+  },
 };
